@@ -5,17 +5,17 @@
   Hi, I'm <strong>Sarthak Kapoor</strong>
 </h1>
 
-<h3>Java Backend Developer | Machine Learning Engineer | DevOps Enthusiast</h3>
+<h3>Backend Developer | Computer Science Student</h3>
 
 <div align="left">
   <img align="right" width="350" src="https://user-images.githubusercontent.com/74038190/221352989-518609ab-b4d1-459e-929f-a08cd2bd9b3c.gif" />
 
   <p>
-    I'm a Java backend developer passionate about building scalable and efficient server-side applications. From designing RESTful APIs to developing robust microservices using Spring Boot, I focus on creating reliable backend systems that power fast and seamless digital experiences.
+    I'm a Computer Science student who builds backend systems and keeps them running. My latest project is <a href="https://github.com/SARTHAK-KAPOOR17/Sentinel-AI">Sentinel AI</a>, a real-time server monitoring platform built in a team of 2. I took its backend from the first API to a <a href="https://sentinel-sarthak.malaysiawest.cloudapp.azure.com">live Azure deployment</a>, with automated tests, Google and GitHub sign-in, and a load test with 100 simulated users.
   </p>
 
   <p>
-    I also explore Machine Learning and DevOps, combining intelligent systems with scalable infrastructure to build modern, production-ready applications.
+    I work with Node.js, Python, Java, PostgreSQL, Kafka and Docker, and I'm looking for a backend internship.
   </p>
 
   <p>
@@ -59,7 +59,7 @@
 
 ### 💻 Programming Languages
 
-<img src="https://skillicons.dev/icons?i=java,python,js,typescript,c" />
+<img src="https://skillicons.dev/icons?i=js,py,java,html,css" />
 
 </td>
 
@@ -67,7 +67,7 @@
 
 ### 📚 Frameworks & Libraries
 
-<img src="https://skillicons.dev/icons?i=spring,react,nodejs,express,Tensorflow" />
+<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,react,sklearn" />
 
 </td>
 
@@ -79,7 +79,7 @@
 
 ### 🗄️ Databases
 
-<img src="https://skillicons.dev/icons?i=mysql,mongodb" />
+<img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,prisma" />
 
 </td>
 
@@ -87,7 +87,7 @@
 
 ### 🧰 Tools & Platforms
 
-<img src="https://skillicons.dev/icons?i=git,linux,docker,kubernetes,aws,postman,vscode,Anaconda" />
+<img src="https://skillicons.dev/icons?i=docker,githubactions,nginx,linux,azure,git,kafka" />
 
 </td>
 
@@ -107,7 +107,7 @@
 
 <br/><br/>
 
-<img src="https://github-readme-stats.vercel.app/api?username=SARTHAK-KAPOOR17&show_icons=true&theme=tokyonight" />
+<img src="https://github-readme-stats.vercel.app/api?username=SARTHAK-KAPOOR17&show_icons=true&hide_rank=true&theme=tokyonight" />
 
 <br/>
 
@@ -119,9 +119,7 @@
 
 # 🚀 Currently Learning
 
-- System Design  
-- Microservices Architecture  
-- DevOps (Docker, Kubernetes, CI/CD)  
+- Kubernetes  
 - Advanced Machine Learning
 
 ---
