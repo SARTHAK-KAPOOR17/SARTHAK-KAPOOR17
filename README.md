@@ -2,7 +2,7 @@
 
 <h1 align="left">
   <img src="https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif" width="28" />
-  Hi, I'm <strong>Sidth</strong>
+  Hi, I'm <strong>Sarthak Kapoor</strong>
 </h1>
 
 <h3>Java Backend Developer | Machine Learning Engineer | DevOps Enthusiast</h3>
@@ -20,7 +20,7 @@
 
   <p>
     <img src="https://img.shields.io/badge/🌍_India-1e1e2e?style=for-the-badge" />
-    <a href="mailto:sarthakkapoor526@gmail.com"><img src="https://img.shields.io/badge/📧sarthakkapooor526l@gmail.com-1e1e2e?style=for-the-badge" /></a>
+    <a href="mailto:sarthakkapoor526@gmail.com"><img src="https://img.shields.io/badge/📧_Email_me-1e1e2e?style=for-the-badge" /></a>
     <img src="https://img.shields.io/badge/🤝_Open_to_Collaboration-1e1e2e?style=for-the-badge" />
     <img src="https://img.shields.io/badge/⚡_Building_Backend_Systems-1e1e2e?style=for-the-badge" />
   </p>
@@ -37,13 +37,9 @@
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logoColor=white" />
   </a>
 
-  <a href="https://twitter.com/YOUR_TWITTER">
-    <img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logoColor=white" />
-  </a>
-
 </p>
 
-<img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB&style=flat-square&color=blue" alt="Profile Visit"/>
+<img src="https://komarev.com/ghpvc/?username=SARTHAK-KAPOOR17&style=flat-square&color=blue" alt="Profile Visit"/>
 
 </div>
 
@@ -107,15 +103,15 @@
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=YOUR_GITHUB&theme=dark&hide_border=true" />
+<img src="https://streak-stats.demolab.com?user=SARTHAK-KAPOOR17&theme=dark&hide_border=true" />
 
 <br/><br/>
 
-<img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB&show_icons=true&theme=tokyonight" />
+<img src="https://github-readme-stats.vercel.app/api?username=SARTHAK-KAPOOR17&show_icons=true&theme=tokyonight" />
 
 <br/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB&layout=compact&theme=tokyonight" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SARTHAK-KAPOOR17&layout=compact&theme=tokyonight" />
 
 </div>
 
